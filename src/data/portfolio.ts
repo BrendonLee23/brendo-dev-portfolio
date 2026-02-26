@@ -79,11 +79,12 @@ export const portfolioData = {
     experience: {
       title: "Experiência Profissional",
       description: "Aqui estão minhas principais experiências durante minha carreira como desenvolvedor.",
+      responsibilitiesTitle: "Responsabilidades",
       items: [
         {
           company: "Freelancer",
           position: "Desenvolvedor Full Stack",
-          period: "2021 - Presente",
+          period: "Jan 2020 - Presente",
           responsibilities: [
             "Desenvolvimento de aplicações web completas",
             "Criação de APIs RESTful com Node.js",
@@ -94,17 +95,53 @@ export const portfolioData = {
         {
           company: "Driven Projects",
           position: "Desenvolvedor Web Full Stack",
-          period: "Abr 2023 – Mai 2024"
+          period: "Jan 2020 - Dez 2023",
+          location: "Rio de Janeiro, RJ, Brasil",
+          responsibilities: [
+            "Entreguei mais de 30 aplicações web para diversos clientes em diferentes setores.",
+            "Desenvolvi soluções personalizadas e de marca branca utilizando React, Node.js, TypeScript e PostgreSQL.",
+            "Implementei APIs REST, interfaces de front-end e integrações de banco de dados de ponta a ponta.",
+            "Segui metodologias ágeis e práticas de testes automatizados para garantir a qualidade do software."
+          ]
         },
         {
-          company: "IT Works S/A",
+          company: "IT WORKS S.A.",
           position: "Desenvolvedor Full Stack",
-          period: "Mai 2024 – Presente"
+          period: "Jan 2024 - Presente",
+          location: "Barueri, SP, Brasil",
+          responsibilities: [
+            "Desenvolvi aplicações full stack escaláveis utilizando React, TypeScript, Node.js e PostgreSQL.",
+            "Projetei e mantive APIs RESTful de alto desempenho seguindo os princípios da Arquitetura Limpa.",
+            "Automatizei pipelines de implantação utilizando CI/CD na AWS e Azure, melhorando a velocidade e a confiabilidade das entregas.",
+            "Apliquei design modular, Código Limpo e melhores práticas para garantir a manutenção a longo prazo.",
+            "Trabalhei em equipes ágeis (Scrum/Kanban), colaborando de perto com stakeholders multifuncionais."
+          ]
         },
         {
           company: "Lugenius",
+          position: "Engenheiro Frontend / Full Stack",
+          period: "Jan 2025 – Jul 2025",
+          location: "Santarém, PA, Brasil",
+          responsibilities: [
+            "Liderei o desenvolvimento de aplicações frontend, sendo responsável por todas as funcionalidades, da implementação à entrega.",
+            "Construí interfaces modernas e responsivas, integrando APIs de back-end e serviços externos.",
+            "Atuei como líder técnico do projeto, coordenando tarefas, orientando decisões de implementação e apoiando os membros da equipe.",
+            "Traduzi requisitos de negócios em soluções técnicas escaláveis e de fácil manutenção.",
+            "Contribuí para discussões de produto e arquitetura em um ambiente dinâmico de startup e hub de inovação."
+          ]
+        },
+        {
+          company: "Cordex",
           position: "Desenvolvedor Full Stack",
-          period: "Junho 2025 – Presente"
+          period: "Ago 2025 – Jan 2026",
+          location: "São Paulo, SP, Brasil",
+          responsibilities: [
+            "Desenvolvi funcionalidades full stack para uma plataforma conversacional focada na criação de agentes inteligentes por meio de interação natural.",
+            "Integrei sistemas de front-end e back-end com serviços de IA, chatbots e construtores de agentes, possibilitando fluxos conversacionais flexíveis e não rígidos.",
+            "Trabalhei com interfaces baseadas em React e serviços de back-end com Nest.js para oferecer experiências de usuário escaláveis e responsivas.",
+            "Colaborei em decisões arquiteturais para garantir a escalabilidade, o desempenho e a facilidade de manutenção da plataforma.",
+            "Trabalhei em estreita colaboração com as partes interessadas do produto, alinhando soluções técnicas com a usabilidade e os objetivos de negócios"
+          ]
         }
       ]
     },
@@ -428,11 +465,12 @@ export const portfolioData = {
     experience: {
       title: "Professional Experience",
       description: "Here are my main experiences during my developer career.",
+      responsibilitiesTitle: "Responsibilities",
       items: [
         {
           company: "Freelancer",
           position: "Full Stack Developer",
-          period: "2021 - Present",
+          period: "Jan 2020 - Present",
           responsibilities: [
             "Development of complete web applications",
             "Creation of RESTful APIs with Node.js",
@@ -442,18 +480,54 @@ export const portfolioData = {
         },
         {
           company: "Driven Projects",
-          position: "Web Fullstack Developer",
-          period: "Apr 2023 – May 2024"
+          position: "Full Stack Web Developer",
+          period: "Jan 2020 - Dec 2023",
+          location: "Rio de Janeiro, RJ, Brazil",
+          responsibilities: [
+            "Delivered over 30 web applications for various clients in different sectors.",
+            "Developed custom and white-label solutions using React, Node.js, TypeScript and PostgreSQL.",
+            "Implemented REST APIs, front-end interfaces and end-to-end database integrations.",
+            "Followed agile methodologies and automated testing practices to ensure software quality."
+          ]
         },
         {
-          company: "IT Works S/A",
-          position: "Fullstack Developer",
-          period: "May 2024 – Present"
+          company: "IT WORKS S.A.",
+          position: "Full Stack Developer",
+          period: "Jan 2024 - Present",
+          location: "Barueri, SP, Brazil",
+          responsibilities: [
+            "Developed scalable full stack applications using React, TypeScript, Node.js and PostgreSQL.",
+            "Designed and maintained high-performance RESTful APIs following Clean Architecture principles.",
+            "Automated deployment pipelines using CI/CD on AWS and Azure, improving delivery speed and reliability.",
+            "Applied modular design, Clean Code and best practices to ensure long-term maintenance.",
+            "Worked in agile teams (Scrum/Kanban), collaborating closely with multifunctional stakeholders."
+          ]
         },
         {
           company: "Lugenius",
-          position: "Fullstack Developer",
-          period: "June 2025 – Present"
+          position: "Frontend / Full Stack Engineer",
+          period: "Jan 2025 – Jul 2025",
+          location: "Santarém, PA, Brazil",
+          responsibilities: [
+            "Led the development of frontend applications, being responsible for all functionalities, from implementation to delivery.",
+            "Built modern and responsive interfaces, integrating back-end APIs and external services.",
+            "Acted as technical lead of the project, coordinating tasks, guiding implementation decisions and supporting team members.",
+            "Translated business requirements into scalable and easy-to-maintain technical solutions.",
+            "Contributed to product and architecture discussions in a dynamic startup and innovation hub environment."
+          ]
+        },
+        {
+          company: "Cordex",
+          position: "Full Stack Developer",
+          period: "Aug 2025 – Jan 2026",
+          location: "São Paulo, SP, Brazil",
+          responsibilities: [
+            "Developed full stack functionalities for a conversational platform focused on creating intelligent agents through natural interaction.",
+            "Integrated front-end and back-end systems with AI services, chatbots and agent builders, enabling flexible and non-rigid conversational flows.",
+            "Worked with React-based interfaces and Nest.js back-end services to offer scalable and responsive user experiences.",
+            "Collaborated on architectural decisions to ensure platform scalability, performance and ease of maintenance.",
+            "Worked in close collaboration with product stakeholders, aligning technical solutions with usability and business objectives"
+          ]
         }
       ]
     },
