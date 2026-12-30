@@ -8,6 +8,7 @@ import belfortImage from '@/assets/belfort-image.jpg';
 import memoryImage from '@/assets/memory-image.png';
 import brendo2Image from '@/assets/brendo2-image.jpg';
 import sensorImage from '@/assets/sensor-image.png';
+import gabrielaImage from '@/assets/gabriela-image.png';
 
 export const portfolioData = {
   pt: {
@@ -155,6 +156,14 @@ export const portfolioData = {
     projects: {
       title: "Projetos Principais",
       items: [
+        {
+          name: "Gabriela Moraes Psicóloga",
+          description: "Site profissional para uma psicóloga que atende online. Apresenta a profissional e sua abordagem, responde às dúvidas mais comuns, reúne publicações do Instagram com busca e leva ao agendamento pelo WhatsApp.",
+          technologies: ["Astro", "HTML5", "CSS3", "JavaScript", "Python"],
+          highlights: ["Design responsivo", "Agendamento via WhatsApp", "Busca de publicações", "Animações acessíveis"],
+          image: gabrielaImage,
+          deploy: "https://gabriela-moraes-psi.vercel.app/"
+        },
         {
           name: "Viagens Aéreas API",
           description: "Plataforma de reservas de viagens com sistema de busca avançada e gestão de reservas.",
@@ -548,6 +557,14 @@ export const portfolioData = {
     projects: {
       title: "Main Projects",
       items: [
+        {
+          name: "Gabriela Moraes Psychologist",
+          description: "Professional website for a psychologist who works online. It presents her and her approach, answers common questions, gathers Instagram posts with search and leads to booking through WhatsApp.",
+          technologies: ["Astro", "HTML5", "CSS3", "JavaScript", "Python"],
+          highlights: ["Responsive design", "WhatsApp booking", "Post search", "Accessible animations"],
+          image: gabrielaImage,
+          deploy: "https://gabriela-moraes-psi.vercel.app/"
+        },
         {
           name: "Air Travel API",
           description: "Travel booking platform with advanced search system and reservation management.",
