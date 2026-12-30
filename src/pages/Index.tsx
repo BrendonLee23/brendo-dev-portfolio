@@ -13,10 +13,10 @@ import { Footer } from '@/components/Footer';
 
 
 import {
-  FaHtml5, FaCss3, FaReact, FaNode, FaAngular, FaFigma, FaGitAlt, FaWindows, FaDocker, FaAws,
+  FaHtml5, FaCss3, FaReact, FaNode, FaAngular, FaFigma, FaGitAlt, FaWindows, FaDocker, FaAws, FaJava,
 } from "react-icons/fa";
 import {
-  SiRedux, SiTypescript, SiExpress, SiNestjs, SiPrisma, SiJest, SiStyledcomponents, SiVite, SiNextdotjs, SiAxios, SiMongodb, SiMysql, SiTypeorm, SiReactquery,
+  SiRedux, SiTypescript, SiExpress, SiNestjs, SiPrisma, SiJest, SiStyledcomponents, SiVite, SiNextdotjs, SiAxios, SiMongodb, SiMysql, SiTypeorm, SiReactquery, SiSpringboot,
 } from "react-icons/si";
 import { IoLogoJavascript } from "react-icons/io";
 import { PiTerminalWindowFill } from "react-icons/pi";
@@ -63,6 +63,8 @@ const skillsIcons = [
   { icon: DiRedis, name: "Redis" },
   { icon: BsFiletypeSql, name: "SQL" },
   { icon: FaPython, name: "Python" },
+  { icon: FaJava, name: "Java" },
+  { icon: SiSpringboot, name: "Spring Boot" },
   { icon: TbBrandCSharp, name: "C#" },
   { icon: FaAws, name: "AWS" },
   { icon: DiVisualstudio, name: "Visual Studio Code" },

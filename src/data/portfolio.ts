@@ -156,7 +156,7 @@ export const portfolioData = {
           position: "Desenvolvedor Full Stack Pleno",
           period: "Ago 2026 – Dez 2026",
           responsibilities: [
-            "Desenvolvi regras de negócio no backend do boleto dinâmico, produto da CERC, cliente da empresa.",
+            "Desenvolvi regras de negócio com Spring Boot e uma versão recente do Java no backend do boleto dinâmico, produto da CERC, cliente da empresa.",
             "Atuei na comunicação assíncrona entre sistemas por mensageria pub/sub, incluindo o tratamento de erros das mensagens.",
             "Trabalhei na conversão de mensagens Avro para JSON, para leitura e processamento na aplicação."
           ]
@@ -567,7 +567,7 @@ export const portfolioData = {
           position: "Mid-level Full Stack Developer",
           period: "Aug 2026 – Dec 2026",
           responsibilities: [
-            "Developed backend business rules for the dynamic boleto (payment slip), a product of CERC, the company's client.",
+            "Developed backend business rules with Spring Boot and a recent Java version for the dynamic boleto (payment slip), a product of CERC, the company's client.",
             "Worked on asynchronous communication between systems through pub/sub messaging, including message error handling.",
             "Worked on converting Avro messages to JSON for reading and processing in the application."
           ]
