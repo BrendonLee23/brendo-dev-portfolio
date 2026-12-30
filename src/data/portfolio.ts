@@ -34,7 +34,7 @@ export const portfolioData = {
       title: "Sobre Mim",
       description: "Desenvolvedor Full Stack com foco em tecnologias modernas e boas práticas de desenvolvimento. Experiência em projetos do front-end ao back-end, sempre buscando código limpo e soluções eficientes.",
       highlights: [
-        "4+ anos de experiência em desenvolvimento web",
+        "6+ anos de experiência em desenvolvimento web",
         "Especialista em React.js e Node.js",
         "Experiência com TypeScript e banco de dados",
         "Conhecimento em DevOps e deploy de aplicações"
@@ -91,6 +91,16 @@ export const portfolioData = {
             "Criação de APIs RESTful com Node.js",
             "Implementação de interfaces responsivas com React",
             "Integração com bancos de dados PostgreSQL"
+          ]
+        },
+        {
+          company: "Projetos Driven",
+          position: "Desenvolvedor Full Stack",
+          period: "Abr 2020 - Dez 2023",
+          responsibilities: [
+            "Atuei no desenvolvimento full stack de aplicações web com React, TypeScript, Node.js e PostgreSQL, em equipe e com Scrum.",
+            "Desenvolvi interfaces, APIs e integrações com banco de dados.",
+            "Escrevi testes unitários, de integração e E2E."
           ]
         },
         {
@@ -435,7 +445,7 @@ export const portfolioData = {
       title: "About Me",
       description: "Full Stack Developer focused on modern technologies and development best practices. Experience in projects from front-end to back-end, always seeking clean code and efficient solutions.",
       highlights: [
-        "4+ years of web development experience",
+        "6+ years of web development experience",
         "React.js and Node.js specialist",
         "Experience with TypeScript and databases",
         "Knowledge in DevOps and application deployment"
@@ -492,6 +502,16 @@ export const portfolioData = {
             "Creation of RESTful APIs with Node.js",
             "Implementation of responsive interfaces with React",
             "Integration with PostgreSQL databases"
+          ]
+        },
+        {
+          company: "Projetos Driven",
+          position: "Full Stack Developer",
+          period: "Apr 2020 - Dec 2023",
+          responsibilities: [
+            "Worked on full stack development of web applications with React, TypeScript, Node.js and PostgreSQL, as part of a Scrum team.",
+            "Built interfaces, APIs and database integrations.",
+            "Wrote unit, integration and E2E tests."
           ]
         },
         {
