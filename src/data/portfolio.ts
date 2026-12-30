@@ -93,21 +93,9 @@ export const portfolioData = {
           ]
         },
         {
-          company: "Driven Projects",
-          position: "Desenvolvedor Web Full Stack",
-          period: "Jan 2020 - Dez 2023",
-          location: "Rio de Janeiro, RJ, Brasil",
-          responsibilities: [
-            "Entreguei mais de 30 aplicações web para diversos clientes em diferentes setores.",
-            "Desenvolvi soluções personalizadas e de marca branca utilizando React, Node.js, TypeScript e PostgreSQL.",
-            "Implementei APIs REST, interfaces de front-end e integrações de banco de dados de ponta a ponta.",
-            "Segui metodologias ágeis e práticas de testes automatizados para garantir a qualidade do software."
-          ]
-        },
-        {
           company: "IT WORKS S.A.",
           position: "Desenvolvedor Full Stack",
-          period: "Jan 2024 - Presente",
+          period: "Jan 2024 - Out 2026",
           location: "Barueri, SP, Brasil",
           responsibilities: [
             "Desenvolvi aplicações full stack escaláveis utilizando React, TypeScript, Node.js e PostgreSQL.",
@@ -141,6 +129,25 @@ export const portfolioData = {
             "Trabalhei com interfaces baseadas em React e serviços de back-end com Nest.js para oferecer experiências de usuário escaláveis e responsivas.",
             "Colaborei em decisões arquiteturais para garantir a escalabilidade, o desempenho e a facilidade de manutenção da plataforma.",
             "Trabalhei em estreita colaboração com as partes interessadas do produto, alinhando soluções técnicas com a usabilidade e os objetivos de negócios"
+          ]
+        },
+        {
+          company: "Giross",
+          position: "Desenvolvedor Full Stack Pleno",
+          period: "Mai 2026 – Ago 2026",
+          responsibilities: [
+            "Atuei no desenvolvimento da versão 3 do Giross Empresas, ferramenta de gerenciamento de entregas de uma empresa de delivery com foco em farmácias.",
+            "Desenvolvi o frontend com versões recentes do Angular e o backend com Node.js e NestJS."
+          ]
+        },
+        {
+          company: "Ideen",
+          position: "Desenvolvedor Full Stack Pleno",
+          period: "Ago 2026 – Dez 2026",
+          responsibilities: [
+            "Desenvolvi regras de negócio no backend do boleto dinâmico, produto da CERC, cliente da empresa.",
+            "Atuei na comunicação assíncrona entre sistemas por mensageria pub/sub, incluindo o tratamento de erros das mensagens.",
+            "Trabalhei na conversão de mensagens Avro para JSON, para leitura e processamento na aplicação."
           ]
         }
       ]
@@ -350,7 +357,7 @@ export const portfolioData = {
         {
           institution: "Wyden",
           course: "Bacharelado em Análise e Desenvolvimento de Sistemas",
-          period: "abr de 2024 – abr de 2026",
+          period: "jan de 2024 – dez de 2027 (previsão)",
           status: "Cursando",
           description: "Graduação com foco em arquitetura de computadores, algoritmos, estrutura de dados, programação orientada a objetos, bancos de dados SQL/NoSQL, cloud, inteligência artificial, métodos ágeis e desenvolvimento web/mobile."
         }
@@ -363,7 +370,7 @@ export const portfolioData = {
         email: "brendo.business1@gmail.com",
         phone: "+55 (92) 98211-3979",
         location: "Manaus, Amazonas - Brasil",
-        languages: "Português (nativo), Inglês (fluente), Espanhol (básico)"
+        languages: "Português (nativo), Inglês (intermediário), Espanhol (básico)"
       }
     },
     services: {
@@ -479,21 +486,9 @@ export const portfolioData = {
           ]
         },
         {
-          company: "Driven Projects",
-          position: "Full Stack Web Developer",
-          period: "Jan 2020 - Dec 2023",
-          location: "Rio de Janeiro, RJ, Brazil",
-          responsibilities: [
-            "Delivered over 30 web applications for various clients in different sectors.",
-            "Developed custom and white-label solutions using React, Node.js, TypeScript and PostgreSQL.",
-            "Implemented REST APIs, front-end interfaces and end-to-end database integrations.",
-            "Followed agile methodologies and automated testing practices to ensure software quality."
-          ]
-        },
-        {
           company: "IT WORKS S.A.",
           position: "Full Stack Developer",
-          period: "Jan 2024 - Present",
+          period: "Jan 2024 - Oct 2026",
           location: "Barueri, SP, Brazil",
           responsibilities: [
             "Developed scalable full stack applications using React, TypeScript, Node.js and PostgreSQL.",
@@ -527,6 +522,25 @@ export const portfolioData = {
             "Worked with React-based interfaces and Nest.js back-end services to offer scalable and responsive user experiences.",
             "Collaborated on architectural decisions to ensure platform scalability, performance and ease of maintenance.",
             "Worked in close collaboration with product stakeholders, aligning technical solutions with usability and business objectives"
+          ]
+        },
+        {
+          company: "Giross",
+          position: "Mid-level Full Stack Developer",
+          period: "May 2026 – Aug 2026",
+          responsibilities: [
+            "Worked on the development of version 3 of Giross Empresas, a delivery management tool for a delivery company focused on pharmacies.",
+            "Developed the frontend with recent Angular versions and the backend with Node.js and NestJS."
+          ]
+        },
+        {
+          company: "Ideen",
+          position: "Mid-level Full Stack Developer",
+          period: "Aug 2026 – Dec 2026",
+          responsibilities: [
+            "Developed backend business rules for the dynamic boleto (payment slip), a product of CERC, the company's client.",
+            "Worked on asynchronous communication between systems through pub/sub messaging, including message error handling.",
+            "Worked on converting Avro messages to JSON for reading and processing in the application."
           ]
         }
       ]
@@ -736,7 +750,7 @@ export const portfolioData = {
         {
           institution: "Wyden",
           course: "Bachelor's in Systems Analysis and Development",
-          period: "Apr 2024 – Apr 2026",
+          period: "Jan 2024 – Dec 2027 (expected)",
           status: "In Progress",
           description: "Degree focused on computer architecture, algorithms, data structures, object-oriented programming, SQL/NoSQL databases, cloud computing, artificial intelligence, agile methods and web/mobile development."
         }
@@ -749,7 +763,7 @@ export const portfolioData = {
         email: "brendo.business1@gmail.com",
         phone: "+55 (92) 98211-3979",
         location: "Manaus, Amazonas - Brazil",
-        languages: "Portuguese (native), English (fluent), Spanish (basic)"
+        languages: "Portuguese (native), English (intermediate), Spanish (basic)"
       }
     },
     services: {
